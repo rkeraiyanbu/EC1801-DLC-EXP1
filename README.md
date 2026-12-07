@@ -1,4 +1,4 @@
-# EC1801-DLC-EXP1
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/7f54dd7a-377f-4214-8528-2748b6025103" /># EC1801-DLC-EXP1
 ### EXPERIMENT 1 
 ### MINIMIZATION AND IMPLEMENTATION OF BOOLEAN FUNCTION
 ## Aim
@@ -98,7 +98,9 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
-![Uploading 1.jpeg…]()
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/cb972442-e7c0-4c41-b3e9-193eb8629f47" />
+
+
 
 
 
